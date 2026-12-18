@@ -1,0 +1,16 @@
+======== SERVER LOG REPORT ========
+Total lines      : 25
+Total words      : 144
+Total characters : 1167
+
+Severity counts:
+  INFO    : 9
+  WARNING : 11
+  ERROR   : 5
+
+Top 5 frequent words:
+  usage       : 8
+  service     : 5
+  started     : 5
+  disk        : 4
+  high        : 4
